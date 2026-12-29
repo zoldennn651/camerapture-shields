@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "camerapture_shields",
+  "version": "${version}",
+  "name": "Camerapture Shields",
+  "description": "Attach Camerapture pictures to shields in an anvil with an interactive crop and positioning editor.",
+  "authors": [
+    "zoldenn"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cameraptureshields.CameraptureShields"
+    ],
+    "client": [
+      "com.cameraptureshields.client.CameraptureShieldsClient"
+    ]
+  },
+  "mixins": [
+    "camerapture_shields.mixins.json",
+    {
+      "config": "camerapture_shields.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "camerapture": ">=1.10.0"
+  }
+}

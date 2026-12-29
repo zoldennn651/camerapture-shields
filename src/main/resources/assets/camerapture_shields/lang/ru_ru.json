@@ -1,0 +1,17 @@
+{
+  "screen.camerapture_shields.editor.title": "Настройка щита",
+  "screen.camerapture_shields.editor.zoom": "%s%%",
+  "screen.camerapture_shields.editor.fit": "Вместить",
+  "screen.camerapture_shields.editor.fill": "Заполнить",
+  "screen.camerapture_shields.editor.center": "По центру",
+  "screen.camerapture_shields.editor.rotate": "Повернуть",
+  "screen.camerapture_shields.editor.reset": "Сбросить",
+  "screen.camerapture_shields.editor.border_on": "Рамка щита: Вкл",
+  "screen.camerapture_shields.editor.border_off": "Рамка щита: Выкл",
+  "screen.camerapture_shields.editor.apply": "Готово",
+  "screen.camerapture_shields.editor.cancel": "Отмена",
+  "screen.camerapture_shields.editor.hint_drag": "ЛКМ: двигать фото",
+  "screen.camerapture_shields.editor.hint_scroll": "Колесо: масштаб",
+  "screen.camerapture_shields.editor.hint_keys": "Стрелки: точнее",
+  "tooltip.camerapture_shields.picture_by": "Фото: %s"
+}

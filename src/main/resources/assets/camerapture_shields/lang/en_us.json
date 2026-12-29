@@ -1,0 +1,17 @@
+{
+  "screen.camerapture_shields.editor.title": "Shield Picture",
+  "screen.camerapture_shields.editor.zoom": "Zoom: %s%%",
+  "screen.camerapture_shields.editor.fit": "Fit",
+  "screen.camerapture_shields.editor.fill": "Fill",
+  "screen.camerapture_shields.editor.center": "Center",
+  "screen.camerapture_shields.editor.rotate": "Rotate",
+  "screen.camerapture_shields.editor.reset": "Reset",
+  "screen.camerapture_shields.editor.border_on": "Shield Rim: On",
+  "screen.camerapture_shields.editor.border_off": "Shield Rim: Off",
+  "screen.camerapture_shields.editor.apply": "Done",
+  "screen.camerapture_shields.editor.cancel": "Cancel",
+  "screen.camerapture_shields.editor.hint_drag": "LMB: move photo",
+  "screen.camerapture_shields.editor.hint_scroll": "Wheel: zoom",
+  "screen.camerapture_shields.editor.hint_keys": "Arrows: nudge",
+  "tooltip.camerapture_shields.picture_by": "Picture by %s"
+}

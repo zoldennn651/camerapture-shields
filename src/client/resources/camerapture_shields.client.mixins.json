@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.cameraptureshields.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ShieldSpecialRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
